@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; --wood:#1c120c; --wood-light:#2a1b12; --paper:#f4e8d1; --paper-deep:#e6d3b1; --ink:#2b1a10; --brass:#c8963e; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; color:var(--paper); background:radial-gradient(ellipse at 50% -20%,#56371f 0,var(--wood) 62%); font-family:var(--font-lora),Georgia,serif; min-height:100vh; }
+button,input,select { font:inherit; }
+button { cursor:pointer; }
+.saloon-title { font-family:var(--font-rye),Georgia,serif; }
+.paper-card { color:var(--ink); background:linear-gradient(135deg,#f8edd9,#e9d8b8); border:1px solid #c8963e; box-shadow:0 6px 18px #09060370,inset 0 0 0 3px #f4e8d188; }
+.wood-panel { background:linear-gradient(135deg,#382316,#21140d); border:1px solid #9a6b30; box-shadow:inset 0 0 0 3px #c8963e20,0 8px 24px #0005; }
+.stamp { border:1px solid currentColor; border-radius:999px; padding:.23rem .55rem; font-size:.68rem; font-weight:700; letter-spacing:.04em; white-space:nowrap; }
+.stamp-home { color:#2e5a36; background:#2e5a3615; }
+.stamp-loan { color:#8b261d; background:#8b261d12; }
+.letter-bar { color:#d5a950; border-bottom:1px solid #976c34; font-family:var(--font-rye),Georgia,serif; scroll-margin-top:1rem; }
+.az-rail { scrollbar-width:none; }
+.az-rail::-webkit-scrollbar { display:none; }
+input:focus,button:focus-visible { outline:2px solid #e6b959; outline-offset:2px; }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; } }

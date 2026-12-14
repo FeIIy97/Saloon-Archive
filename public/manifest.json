@@ -1,0 +1,10 @@
+{
+  "name": "Jürgens Musik-Saloon",
+  "short_name": "Musik-Saloon",
+  "description": "Platten, CDs & Archiv",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1C120C",
+  "theme_color": "#1C120C",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
